@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-02
+
+- Verify plugin startup with DeepSeek Harness `0.2.2-rc.5` and run the offline test suite.
+- Document the verified DSH runtime for this compatibility release.
+
 ## [1.3.0] — 2026-10-01
 
 **Renamed** from `@samebits/dsh-web-search-openrouter` to `dsh-web-search-gateway`,

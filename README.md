@@ -1,5 +1,7 @@
 # dsh-web-search-gateway
 
+Verified with DeepSeek Harness `0.2.2-rc.5` (host startup and offline tests).
+
 **Grounded web search for DeepSeek Harness, on the gateway you already pay for.**
 
 [![CI](https://github.com/vitas/dsh-web-search-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/vitas/dsh-web-search-gateway/actions/workflows/ci.yml)
